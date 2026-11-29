@@ -11,8 +11,19 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Science"><itunes:category text="Medicine"/></itunes:category>
-  <lastBuildDate>Sun, 22 Nov 2026 05:40:09 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 16:40:31 +0000</lastBuildDate>
   <!-- EPISODES (newest first) -->
+  <item>
+    <title>Episode 005 — Week of November 23, 2026: CGM without insulin (CONNECT), new-onset AF in the ICU, and Lp(a)HORIZON</title>
+    <description>Three segments: CONNECT — a real-time glucose sensor in non-insulin-treated type 2 diabetes; a systematic review of new-onset atrial fibrillation in the critically ill; and Lp(a)HORIZON — pelacarsen lowered lipoprotein(a) by three quarters and changed nothing. Quiz: holding the ACE inhibitor on the morning of surgery.</description>
+    <content:encoded><![CDATA[Three segments: CONNECT — a real-time glucose sensor in non-insulin-treated type 2 diabetes; a systematic review of new-onset atrial fibrillation in the critically ill; and Lp(a)HORIZON — pelacarsen lowered lipoprotein(a) by three quarters and changed nothing. Quiz: holding the ACE inhibitor on the morning of surgery.<br><br><p><b>Segment 1</b> — Oser TK, et al. Continuous glucose monitoring in non–insulin-treated type 2 diabetes (CONNECT). N Engl J Med 2026;395:1717, doi 10.1056/NEJMoa2608571. Journal Watch Editor's Pick, Jeffrey Kohlwes.</p><br><p><b>Segment 2</b> — Tan SWZ, et al. New-onset atrial fibrillation in critically ill patients: a systematic review of in-hospital and post-discharge outcomes. Crit Care Med 2026 (publish ahead of print, Nov 12), doi 10.1097/CCM.0000000000007412.</p><br><p><b>Segment 3</b> — Cho L, Nicholls SJ, et al., for the Lp(a)HORIZON Investigators. Pelacarsen and cardiovascular outcomes in patients with high lipoprotein(a). N Engl J Med 2026 (Nov 7), doi 10.1056/NEJMoa2610159.</p><br><p><b>Intro</b> — PHAC FluWatch+ week 46 · Health Canada advisory, Nov 25, 2026 (semaglutide and NAION) · Rochwerg B, et al. FISSH, Lancet Respir Med 2026, doi 10.1016/S2213-2600(26)00347-4 (Dalhousie co-authors) · MILD-MT and LATE-MT, N Engl J Med 2026 (Journal Watch, Seemant Chaturvedi).</p><br><p><b>Mark's sources</b> — Segment 1: Jeffrey Kohlwes, NEJM Journal Watch (confident tier). Segment 2: no editorial; intensive-care clinicians on Bluesky and the ESICM NOAF-ICU survey (tentative tier). Segment 3: European Atherosclerosis Society statement after Lp(a)HORIZON (firm-but-hedged tier).</p><br><p><b>Quiz answer</b> — perioperative hypotension 31.2% vs 45.5% when the morning ACE inhibitor/ARB is omitted (BMJ 2026;395:e101087).</p><br><p>Digest: https://claude.ai/artifact/6xnFzaohkVktcRSN57WB4s</p>]]></content:encoded>
+    <enclosure url="https://c97719870.github.io/cacme-podcast/episodes/005-2026-11-23.mp3" length="14815204" type="audio/mpeg"/>
+    <guid isPermaLink="false">cacme-005</guid>
+    <pubDate>Sun, 29 Nov 2026 16:40:31 +0000</pubDate>
+    <itunes:duration>1852</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Episode 004 — Week of November 16, 2026: OPTIMAL-STROKE, and the ACG cirrhosis checklist</title>
     <description>Blood pressure after a stroke — the OPTIMAL-STROKE trial and whether under 120 is the new target; the ACG 2026 preventive-care guideline for cirrhosis (carvedilol to prevent ascites, ultrasound plus AFP, RSV and COVID vaccines); plus PROGRESS, STREAM, two atrial-fibrillation papers, the 2021 chest-pain guideline, two Halifax papers and the flu week. Quiz: the TAPSE cut-off.</description>
